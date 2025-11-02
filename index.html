@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="max-w-6xl mx-auto">
+    <header class="grid grid-cols-[auto_44px_44px] gap-2 p-2 border-b">
+            <img src="soccerball.svg" width="90" height="90">
+            <a class="border w-11 h-11 flex justify-around rounded-full hover:bg-slate-100" href="#"><img class="w-4" src="person.svg"></a>
+            <a class="border w-11 h-11 flex justify-around rounded-full hover:bg-slate-100" href="#"><img class="w-4" src="cart3.svg" alt="cart"></a>
+    </header>
+    <nav class="bg-mygreen">
+        <ul class="flex flex-col sm:flex-row sm:border-b border-mypink">
+            <li class=" border-b border-black-200 sm:border-b-0 hover:bg-amber-50">
+            <a href="#" class="block py-2 px-3">Basketball</a>
+            </li> 
+           <li class="border-b border-black-200 sm:border-b-0 hover:bg-amber-50">
+            <a href="#" class="block py-2 px-3">Baseball</a>
+           </li> 
+           <li class=" border-b border-black-200 sm:border-b-0 hover:bg-amber-50">
+            <a href="#" class="block py-2 px-3">Football</a>
+           </li> 
+           <li class="text-mypink border-b border-black-200 sm:border-b-0 hover:bg-amber-50">
+            <a href="#" class="block py-2 px-3">Reviews</a>
+           </li> 
+        </ul>
+    </nav>
+    <main class="max-w-7xl m-auto">
+        <h1 class="text-2xl m-4 font-margarine">Customer Reviews</h1>
+        <div id="reviewsHere" class="grid gap-2 m-2 sm:grid-cols-2 md:grid-cols-3"></div>
+    </main>
+
+    <script src="scripts.js" type="module"></script>
+</body>
+</html>
